@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas Lily ❤️</title>
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  min-height:100vh;
+  overflow-x:hidden;
+  font-family:Georgia,serif;
+  background:
+    radial-gradient(circle at 50% 10%,#236343,#092c26 50%,#020b0b);
+  color:white;
+  text-align:center;
+}
+
+.snow {
+  position:fixed;
+  top:-20px;
+  color:white;
+  pointer-events:none;
+  z-index:1;
+  animation:fall linear infinite;
+}
+
+@keyframes fall {
+  to {transform:translateY(110vh) rotate(360deg);}
+}
+
+.container {
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:30px 18px;
+  position:relative;
+  z-index:2;
+}
+
+.lights {
+  font-size:25px;
+  letter-spacing:8px;
+  margin-bottom:25px;
+  animation:glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+  from {filter:brightness(.7);}
+  to {filter:brightness(2);}
+}
+
+h1 {
+  font-size:clamp(38px,9vw,65px);
+  color:#ffe3a0;
+  text-shadow:0 0 15px #ffbd50,0 0 35px #ff3030;
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse {
+  50% {transform:scale(1.04);}
+}
+
+.lily {
+  font-size:30px;
+  color:#ffc4d5;
+  margin:15px 0;
+  text-shadow:0 0 20px #ff4e8c;
+}
+
+.tree {
+  font-size:95px;
+  margin:10px 0;
+  filter:drop-shadow(0 0 20px #44ff9a);
+  animation:sway 3s infinite ease-in-out;
+}
+
+@keyframes sway {
+  50% {transform:rotate(4deg);}
+}
+
+.card {
+  width:100%;
+  max-width:450px;
+  padding:30px 22px;
+  border:1px solid #f5c76b;
+  border-radius:25px;
+  background:rgba(255,255,255,.09);
+  backdrop-filter:blur(12px);
+  box-shadow:0 0 35px rgba(255,190,80,.25);
+}
+
+.card p {
+  font-size:19px;
+  line-height:1.8;
+  color:#fff4e1;
+}
+
+.special {
+  color:#ffb5c5;
+  font-size:25px;
+  font-weight:bold;
+  line-height:1.5;
+  margin:20px 0;
+  text-shadow:0 0 15px #ff477b;
+}
+
+button {
+  margin-top:25px;
+  padding:15px 28px;
+  border:none;
+  border-radius:50px;
+  background:linear-gradient(45deg,#bd002e,#edbd55);
+  color:white;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 0 20px #ff526c;
+}
+
+button:active {
+  transform:scale(.95);
+}
+
+#surprise {
+  display:none;
+  margin-top:25px;
+  color:#ffd1df;
+  font-size:23px;
+  line-height:1.8;
+  animation:appear 1.5s ease;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(20px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+.footer {
+  margin-top:30px;
+  color:#f4d9a2;
+  font-size:14px;
+  line-height:2;
+}
+
+.heart {
+  position:fixed;
+  bottom:-30px;
+  animation:rise 7s linear forwards;
+  pointer-events:none;
+  z-index:1;
+}
+
+@keyframes rise {
+  to {
+    transform:translateY(-110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+
+.star {
+  position:fixed;
+  color:#ffe7a1;
+  animation:twinkle 2s infinite alternate;
+  pointer-events:none;
+}
+
+@keyframes twinkle {
+  from {opacity:.2;transform:scale(.7);}
+  to {opacity:1;transform:scale(1.4);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="lights">✨ 🔴 🟡 🟢 ✨</div>
+
+  <h1>Merry Christmas</h1>
+
+  <div class="lily">For My Beautiful Lily 🌹</div>
+
+  <div class="tree">🎄</div>
+
+  <div class="card">
+
+    <p>
+      A little Christmas magic for someone
+      incredibly special... ❤️
+    </p>
+
+    <div class="special">
+      Merry Christmas, Lily! 🎅😘❤️🥹
+    </div>
+
+    <p>
+      You're the most special person.
+      I hope your Christmas is filled with
+      happiness, beautiful memories,
+      endless smiles and all the love
+      your heart deserves. ❤️
+    </p>
+
+    <button onclick="reveal()">
+      🎁 Open Your Christmas Surprise
+    </button>
+
+    <div id="surprise">
+
+      ❤️🥹😘
+
+      <br><br>
+
+      Lily, I'm the universe...
+
+      <br>
+
+      And I'm jealous you're not mine. 🥲🥲❤️
+
+      <br><br>
+
+      If I could make one Christmas wish,
+      it would be to have a little place
+      in your heart. 🥹💋
+
+      <br><br>
+
+      You're special, Lily. Never forget that. 🌹
+
+      <br><br>
+
+      Merry Christmas, my favourite human! 🎄❤️
+
+    </div>
+
+  </div>
+
+  <div class="footer">
+
+    Made with ❤️, a little jealousy
+    and lots of Christmas magic.
+
+    <br>
+
+    🎅✨ Merry Christmas Lily ✨🎅
+
+  </div>
+
+</div>
+
+<script>
+
+// Falling Christmas snow
+for(let i=0;i<70;i++) {
+  let snow=document.createElement("div");
+  snow.className="snow";
+  snow.innerHTML="❄";
+  snow.style.left=Math.random()*100+"vw";
+  snow.style.fontSize=(Math.random()*15+8)+"px";
+  snow.style.animationDuration=(Math.random()*6+4)+"s";
+  snow.style.animationDelay=Math.random()*7+"s";
+  document.body.appendChild(snow);
+}
+
+// Floating hearts and Christmas magic
+setInterval(()=>{
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML=["❤️","💖","💕","✨","🎄","😘"][Math.floor(Math.random()*6)];
+  h.style.left=Math.random()*100+"vw";
+  h.style.fontSize=(Math.random()*20+15)+"px";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),7000);
+},450);
+
+// Twinkling stars
+for(let i=0;i<25;i++) {
+  let star=document.createElement("div");
+  star.className="star";
+  star.innerHTML="✦";
+  star.style.left=Math.random()*100+"vw";
+  star.style.top=Math.random()*100+"vh";
+  star.style.animationDelay=Math.random()*3+"s";
+  document.body.appendChild(star);
+}
+
+// Surprise reveal
+function reveal() {
+  document.getElementById("surprise").style.display="block";
+  document.querySelector("button").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
